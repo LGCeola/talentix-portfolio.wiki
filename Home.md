@@ -12,8 +12,6 @@ Projeto de Portfólio de Engenharia de Software (Católica SC), linha **Web Apps
 | 🔍 **Qualidade (SonarQube Cloud)** | https://sonarcloud.io/project/overview?id=LGCeola_talentix-portfolio |
 | ⚙️ **Pipeline (GitHub Actions)** | https://github.com/LGCeola/talentix-portfolio/actions |
 
-> O Talentix é um projeto acadêmico em testes: use apenas **currículos fictícios**.
-
 ## O problema
 
 Recrutadores recebem muitos currículos por vaga e fazem a triagem inicial à mão, com critérios pouco padronizados. Candidatos raramente recebem retorno e não sabem por que não avançaram. Na pesquisa com usuários, 77,8% relataram dificuldade pela falta de feedback e 88,9% acharam útil receber sugestões de melhoria.

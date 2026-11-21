@@ -30,5 +30,5 @@ Seção 6 do [RFC](https://github.com/LGCeola/talentix-portfolio/blob/main/docs/
 
 - Com a autorização do candidato, o texto do currículo e os critérios da vaga são enviados à **TypeSafe, nos Estados Unidos**, para estimar o nível em cada critério.
 - **Antes do envio**, o sistema remove nome, e-mail, telefone, CPF, CEP, links de perfil e datas completas. A remoção é por padrões e pode não alcançar outros dados escritos no currículo.
-- O **prazo de retenção** da TypeSafe ainda está **a confirmar**. Por isso, a tela de envio avisa que o Talentix é um projeto acadêmico em testes e pede **apenas currículos fictícios**.
+- O **prazo de retenção** da TypeSafe ainda está **a confirmar**.
 - O envio pode ser desligado a qualquer momento pela configuração `JEV_ENABLED`; a análise passa a usar só a busca por termos.
